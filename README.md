@@ -12,6 +12,12 @@ cannot transcode the video.
 Made for LineageOS or AOSP without Google Play services. There is no GMS, no
 Firebase, no analytics and no ads in this app.
 
+## Screenshots
+
+| Downloading | Webcam Recordings | Settings |
+| --- | --- | --- |
+| <img src="docs/screenshot-01.png" width="260" alt="Downloading a recording"> | <img src="docs/screenshot-02.png" width="260" alt="Webcam Recordings"> | <img src="docs/screenshot-03.png" width="260" alt="Settings"> |
+
 ## Features
 
 - SFTP download from the storage server that receives the webcam uploads.
