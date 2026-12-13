@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Webcam Monitor</string>
+
+    <!-- Main screen -->
+    <string name="settings">Settings</string>
+    <string name="refresh">Refresh</string>
+    <string name="recordings">Recordings</string>
+    <string name="no_recordings">No recordings yet</string>
+    <string name="no_recordings_hint">Configure the storage server in Settings, then tap Sync.</string>
+    <string name="not_configured">Not configured</string>
+    <string name="not_configured_hint">Open Settings and enter the storage server, username and backup folder.</string>
+    <string name="ready">Ready</string>
+    <string name="connecting">Connecting to server…</string>
+    <string name="listing">Reading backup folder…</string>
+    <string name="downloading">Downloading</string>
+    <string name="preparing">Preparing…</string>
+    <string name="up_to_date">Up to date</string>
+    <string name="sync">Sync</string>
+    <string name="stop_sync">Stop download</string>
+    <string name="download_new">Download %1$d new</string>
+    <string name="download_new_size">Download %1$d new (%2$s)</string>
+    <string name="last_sync">Last sync: %1$s</string>
+    <string name="last_sync_never">Last sync: never</string>
+    <string name="new_count">%1$d new</string>
+    <string name="downloaded_count">%1$d downloaded</string>
+    <string name="free_space">%1$s free</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="remote_only">On server</string>
+    <string name="local_only">Local only</string>
+    <string name="size_mismatch">Incomplete</string>
+    <string name="incomplete_hint">The local copy does not match the server size. Download it again.</string>
+    <string name="play">Play</string>
+    <string name="download">Download</string>
+    <string name="redownload">Download again</string>
+    <string name="delete_local">Delete local copy</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_to_movies">Save to Movies</string>
+    <string name="saved_to_movies">Saved to Movies/Webcam Monitor</string>
+    <string name="save_to_movies_failed">Could not save to Movies. The app-private copy is still available.</string>
+    <string name="public_copy_done">Public copy</string>
+    <string name="public_copy_failed">Public copy failed</string>
+    <string name="public_copy_none">App-private only</string>
+    <string name="share">Share</string>
+    <string name="share_raw">Share MP4 (raw)</string>
+    <string name="share_zip">Share ZIP (no recompression)</string>
+    <string name="zip_preparing">Preparing ZIP…</string>
+    <string name="zip_failed">Could not create ZIP: %1$s</string>
+    <string name="share_failed">Could not share recording: %1$s</string>
+    <string name="more_actions">More actions</string>
+    <string name="delete_recording_title">Delete local copy?</string>
+    <string name="delete_recording_message">This removes the downloaded video and, if it exists, its public copy in Movies/Webcam Monitor. The file stays on the server.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="delete_failed">Could not delete recording</string>
+
+    <!-- Sync / errors -->
+    <string name="sync_failed">Sync failed: %1$s</string>
+    <string name="download_failed">Download failed: %1$s</string>
+    <string name="download_complete">Downloaded %1$d recording(s)</string>
+    <string name="download_complete_with_errors">Downloaded %1$d recording(s), %2$d failed</string>
+    <string name="storage_low">Not enough free space to download the recording.</string>
+    <string name="offline_banner">Server unavailable. Showing downloaded recordings.</string>
+    <string name="retry">Retry</string>
+    <string name="download_confirm_title">Download new recordings?</string>
+    <string name="download_confirm_message">%1$d recording(s), %2$s total.</string>
+    <string name="download_confirm">Download</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="downloaded_size">%1$s downloaded</string>
+    <string name="of_total">%1$s of %2$s</string>
+    <string name="progress_summary_name">%1$d of %2$d • %3$d%% • %4$s</string>
+
+    <!-- Settings -->
+    <string name="server">Server</string>
+    <string name="host">Hostname or IP</string>
+    <string name="port">Port</string>
+    <string name="username">Username</string>
+    <string name="remote_path">Backup folder</string>
+    <string name="remote_path_hint">Absolute path on the server, e.g. /home/admin/Webcam_Backup</string>
+    <string name="authentication">Authentication</string>
+    <string name="auth_key">SSH key (recommended)</string>
+    <string name="auth_key_summary">No password is stored on the device.</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_password_summary">The password is encrypted with the Android Keystore.</string>
+    <string name="password">Password</string>
+    <string name="password_saved_hint">Leave blank to keep the stored password.</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="save">Save</string>
+    <string name="test_connection">Test connection</string>
+    <string name="testing">Testing…</string>
+    <string name="test_ok">Connected. %1$d recording(s) found.</string>
+    <string name="test_failed">Connection failed: %1$s</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="settings_save_failed">Could not save settings: %1$s</string>
+    <string name="settings_save_failed_short">Could not save settings.</string>
+    <string name="invalid_settings">Check the hostname, port and backup folder.</string>
+    <string name="invalid_port">Port must be between 1 and 65535.</string>
+    <string name="missing_host">Hostname is required.</string>
+    <string name="missing_username">Username is required.</string>
+    <string name="missing_path">Backup folder is required.</string>
+    <string name="missing_password">Password is required for password authentication.</string>
+    <string name="behavior">Behavior</string>
+    <string name="auto_refresh">Refresh on launch</string>
+    <string name="auto_refresh_summary">List new recordings when the app opens. Nothing is downloaded automatically.</string>
+    <string name="storage_private">Downloaded videos are stored privately in %1$s</string>
+
+    <!-- SSH key section -->
+    <string name="ssh_key">SSH key</string>
+    <string name="ssh_key_loading">Preparing key…</string>
+    <string name="ssh_key_missing">No key generated yet.</string>
+    <string name="ssh_key_fingerprint">Fingerprint: %1$s</string>
+    <string name="ssh_key_public">Public key</string>
+    <string name="copy_public_key">Copy public key</string>
+    <string name="copy_fingerprint">Copy fingerprint</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="share_public_key">Share public key</string>
+    <string name="install_key">Install key on server…</string>
+    <string name="install_key_title">Install public key</string>
+    <string name="install_key_message">Enter the SSH password for %1$s. It is used once to append the public key to ~/.ssh/authorized_keys and is not saved.</string>
+    <string name="install_key_confirm">Install</string>
+    <string name="install_key_success">Public key installed. Key authentication is ready.</string>
+    <string name="install_key_already">The public key is already installed.</string>
+    <string name="install_key_failed">Could not install the key: %1$s</string>
+    <string name="install_key_manual">If the server disables password login, copy the public key and add it to ~/.ssh/authorized_keys manually.</string>
+    <string name="regenerate_key">Generate new key…</string>
+    <string name="regenerate_key_title">Generate a new SSH key?</string>
+    <string name="regenerate_key_message">The current key will stop working on the server until the new public key is installed. Downloaded recordings are not affected.</string>
+    <string name="regenerate">Generate</string>
+    <string name="key_regenerated">New SSH key generated. Install it on the server.</string>
+    <string name="key_generation_failed">Could not generate an SSH key: %1$s</string>
+    <string name="key_storage_failed">Could not read the stored SSH key. Generate a new key.</string>
+
+    <!-- Host key -->
+    <string name="host_key">Server host key</string>
+    <string name="host_key_none">Not trusted yet. The fingerprint is shown on the first connection.</string>
+    <string name="host_key_trusted">Trusted: %1$s</string>
+    <string name="host_key_forget">Forget host key</string>
+    <string name="host_key_forget_message">The next connection will ask you to trust the server again.</string>
+    <string name="host_key_changed_title">Server host key changed</string>
+    <string name="host_key_changed_message">The server presented a different host key than before.\n\nExpected: %1$s\nReceived: %2$s\n\nThis can happen after a server reinstall, but it can also indicate a man-in-the-middle attack. Forgetting the old key and trusting the new one is only safe if you changed the server yourself.</string>
+    <string name="host_key_forget_and_trust">Forget and trust new key</string>
+    <string name="host_key_unknown_title">Trust this server?</string>
+    <string name="host_key_unknown_message">The server %1$s presented this host key:\n\n%2$s\n\nCompare it with the server fingerprint (ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub) before trusting it.</string>
+    <string name="host_key_trust">Trust</string>
+    <string name="host_key_mismatch">Host key verification failed.</string>
+
+    <!-- Permissions -->
+    <string name="permission_notifications_title">Allow download notifications</string>
+    <string name="permission_notifications_message">Android uses an ongoing notification for background downloads. Without it, the system may hide download progress and stop the transfer when the screen turns off.</string>
+    <string name="permission_settings">Open app settings</string>
+    <string name="permission_denied">Permission denied. You can grant it in the app settings.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_download">Downloads</string>
+    <string name="notification_channel_download_description">Shown while webcam recordings are being downloaded.</string>
+    <string name="notification_connecting">Connecting to server…</string>
+    <string name="notification_downloading">Downloading webcam recordings</string>
+    <string name="notification_downloading_text">%1$d of %2$d • %3$d%%</string>
+    <string name="notification_preparing">Preparing download…</string>
+    <string name="notification_stop">Stop</string>
+    <string name="notification_complete">Downloads complete</string>
+    <string name="notification_error">Download failed</string>
+    <string name="notification_tap">Tap to open Webcam Monitor</string>
+    <string name="notification_finishing">Finishing %1$s…</string>
+
+    <!-- Player -->
+    <string name="player_error">Could not play recording: %1$s</string>
+    <string name="player_missing">Recording not found.</string>
+    <string name="back">Back</string>
+</resources>

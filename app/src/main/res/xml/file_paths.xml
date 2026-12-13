@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="videos_external"
+        path="Movies/Webcam Monitor/" />
+    <files-path
+        name="videos_internal"
+        path="videos/" />
+    <cache-path
+        name="shared"
+        path="shared/" />
+    <cache-path
+        name="thumbnails"
+        path="thumbnails/" />
+</paths>
